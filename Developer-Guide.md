@@ -9,10 +9,10 @@ Firstly, you need to pull our codes from Github, make sure that you already inst
 
 `git clone https://github.com/lvarayut/S5.git`
 
-At this point, you should get the codes ready for developing. However, you should not run the site yet because the database is not installed. Configure the **parameters.yml**
+At this point, you should get the codes ready for developing. However, you should not run the site yet because the database is not installed. So, you must setup the your database name/password. Open the **parameters.yml** file
 
-```yaml
-# This file is auto-generated during the composer install
+```yml
+# /htdocs/S5/app/config
 parameters:
     database_driver: pdo_mysql
     database_host: 127.0.0.1
