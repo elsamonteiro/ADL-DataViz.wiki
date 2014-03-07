@@ -40,7 +40,9 @@ The database is currently installed. We also provided some default data for the 
 
 `php app/console doctrine:fixtures:load`
 
-That's it for the procedure of installation. Now, let's open <http://localhost/s5/app_dev.php> to see our beautiful web page.
+That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page.
 ##Architecture
+
+![S5-Archritecture](https://googledrive.com/host/0B1dk2UFQSRerVGJIaFdXeTF2Z3c/S5-Architecture.png)
 
 ##Back-end site
