@@ -40,9 +40,20 @@ The database is currently installed. We also provided some default data for the 
 
 `php app/console doctrine:fixtures:load`
 
-That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page.
+That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page!
 ##Architecture
 
-![S5-Archritecture](https://googledrive.com/host/0B1dk2UFQSRerVGJIaFdXeTF2Z3c/S5-Architecture.png)
+The architecture is composed of four independent layers - **User interface**, **Security**, **Content processing**, and **Content provider** layer. We intently designed these independent layers  for the sake of separately developing, testing, and deploying. This means that you can have small teams working on deferent tasks without interruptions from each other. 
+
+<p align="center">
+<img src="https://googledrive.com/host/0B1dk2UFQSRerVGJIaFdXeTF2Z3c/S5-Architecture.png" alt="S5-Archritecture"/>
+</p>
+
+* User interface layer - Contains deferent graphic user interface types (View)
+* Security layer - Authenticate and Authorize a user by using (Symfony Security System)[http://symfony.com/doc/current/book/security.html] 
+* Content processing layer - is the glue between **User interface layer** and **Content provider layer**. It is used to generate/filter data for a requested graph. (Controller)
+* Content provider layer - Deals with fetching data from the database and also importing new data.  
+
+You can notice that our architecture follows the concept of **Model-View-Controller**, [MVC](http://en.wikipedia.org/wiki/Model–view–controller) as well.   
 
 ##Back-end site
