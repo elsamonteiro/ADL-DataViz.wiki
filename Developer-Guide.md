@@ -9,7 +9,11 @@ Firstly, you need to pull our codes from Github, make sure that you already inst
 
 `git clone https://github.com/lvarayut/S5.git`
 
-At this point, you should get the codes ready for developing. However, you should not run the site yet because the database is not installed. So, you must setup the your database name/password. Open the **parameters.yml** file
+Now, you must install dependencies of our project, it take for a while to install them:
+
+`php composer.phar install`
+
+At this point, you should get the codes ready for developing. However, you could not be able run the site yet because the database is not already installed. So, you must setup the your database username/password. Open the **parameters.yml** file
 
 ```yml
 # /htdocs/S5/app/config
@@ -18,8 +22,8 @@ parameters:
     database_host: 127.0.0.1
     database_port: null
     database_name: visplat
-    database_user: root
-    database_password: null
+    database_user: root            #Change it to be your own database username
+    database_password: null        #Change it to be your own database password
     mailer_transport: smtp
     mailer_host: 127.0.0.1
     mailer_user: null
@@ -28,12 +32,15 @@ parameters:
     secret: ThisTokenIsNotSoSecretChangeIt
 ```
 
-Let's install the database. 
+Now, let's install the database by using the following command: 
 
 `php app/console doctrine:database:create`
 
-The database is currently install
+The database is currently installed. We also provided some default data for the good starting point:
 
+`php app/console doctrine:fixtures:load`
+
+That's it for the procedure of installation. Now, let's open <localhost/s5/app_dev.php> to see our beautiful web page.
 ##Architecture
 
 ##Back-end site
