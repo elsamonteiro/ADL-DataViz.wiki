@@ -11,7 +11,7 @@ Firstly, you need to pull our codes from Github, make sure that you already inst
 
 At this point, you should get the codes ready for developing. However, you should not run the site yet because the database is not installed. Configure the **parameters.yml**
 
-```
+```yml
 # This file is auto-generated during the composer install
 parameters:
     database_driver: pdo_mysql
