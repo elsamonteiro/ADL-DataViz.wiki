@@ -49,11 +49,14 @@ The architecture is composed of four independent layers - **User interface**, **
 <img src="https://googledrive.com/host/0B1dk2UFQSRerVGJIaFdXeTF2Z3c/S5-Architecture.png" alt="S5-Archritecture"/>
 </p>
 
-* User interface layer - Contains deferent graphic user interface types (View)
-* Security layer - Authenticate and Authorize a user by using (Symfony Security System)[http://symfony.com/doc/current/book/security.html] 
-* Content processing layer - is the glue between **User interface layer** and **Content provider layer**. It is used to generate/filter data for a requested graph. (Controller)
-* Content provider layer - Deals with fetching data from the database and also importing new data.  
+* **User interface layer** - Contains deferent graphic user interface types (View)
+* **Security layer** - Authenticate and Authorize a user by using [Symfony Security System](http://symfony.com/doc/current/book/security.html)
+* **Content processing layer** - is the glue between **User interface layer** and **Content provider layer**. It is used to generate/filter data for a requested graph. (Controller)
+* **Content provider layer** - Deals with fetching data from the database and also importing new data.  
 
 You can notice that our architecture follows the concept of **Model-View-Controller**, [MVC](http://en.wikipedia.org/wiki/Model–view–controller) as well.   
 
 ##Back-end site
+
+The **Back-end site** is developed by using  [SonataAdminBundle](https://github.com/sonata-project/SonataAdminBundle) which provides many good tools for dealing with adding/updating/deleting data in the database. 
+In our back-end site, we have developed two components for the sake of managing **Users** and **Roles**. Please take a look at files placed in the **/htdocs/S5/src/Enstb/Bundle/VisplatBundle/Administrator** 
