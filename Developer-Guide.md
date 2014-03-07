@@ -9,7 +9,7 @@ Firstly, you need to pull our codes from Github, make sure that you already inst
 
 `git clone https://github.com/lvarayut/S5.git`
 
-Now, you must install dependencies of our project, it take for a while to install them:
+Now, you must install dependencies of our project, it takes for a while to install them:
 
 `php composer.phar install`
 
@@ -40,7 +40,7 @@ The database is currently installed. We also provided some default data for the 
 
 `php app/console doctrine:fixtures:load`
 
-That's it for the procedure of installation. Now, let's open <localhost/s5/app_dev.php> to see our beautiful web page.
+That's it for the procedure of installation. Now, let's open <http://localhost/s5/app_dev.php> to see our beautiful web page.
 ##Architecture
 
 ##Back-end site
