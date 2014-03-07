@@ -1,19 +1,18 @@
-
 ***
 
 
-On this page, you will find **guidelines for how to use our visualization platform**, depending on whether you are the administrator of the platform, a member of the medical staff or the patient or one of his relatives.
-If you encounter any issue or need to ask for a question, do not hesitate to [contact us].
+On this page, you will find **guidelines for how to use our visualization platform**, depending on whether you are [the administrator of the platform](#administrator), [a member of the medical staff](#medical-staff) or [the patient or one of his relatives](#patient-and-relatives).
+If you encounter any issue or need to ask for a question, do not hesitate to [contact us](https://github.com/lvarayut/S5#feedback).
 
 
-### For all users :
+## For all users
 
 To access the platform, you have to **enter your login and password**. If you do not have one, do ask the administrator of the platform or the doctor in charge.
 
 If you want to **log out**, click on _your login_ on the top-right of your screen, and then on _log out_.
 
 
-### If you are a patient or a relative :
+## Patient and relatives
 
 Once you have entered your login and password, you should be able to have access to the **status table**, which shows a sythesis of the activities performed on the considered period.
 
@@ -24,7 +23,7 @@ Once you have entered your login and password, you should be able to have access
 You can choose the period you want to consider by using the **time filter** on the top-right of your screen.
 
 
-### If you are a member of the medical staff :
+## Medical staff
 
 Once you have entered your login and password, you should be able to have access to several pages.
 On each of these pages, you can use the **patient and time filters** on the top-right of your screen.
@@ -59,7 +58,7 @@ This page enables you to manage roles and users. You can list them, filter or de
 To add new data, you can click on _Import dataset_. There you choose the patient concerned by the data, you choose your file, and submit. Nothing easier !
 
 
-### If you are the administrator of the platform :
+## Administrator
 
 Once you have entered your login and password, you should be able to have access to your **dashboard**.
 This page enables you to manage roles and users. You can list them, filter or delete them, or add a new one.
