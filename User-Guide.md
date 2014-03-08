@@ -48,7 +48,7 @@ The chronological dependence between activities is reprensented in the **Gantt c
 
   3) On the **Sensors** page :
 
-_to be filled_
+For now there is no graph on this page: we have not had enough time to create graphs for this page. However, you can read [there](https://github.com/lvarayut/S5/wiki/Further-Development#wiki-graphs-and-charts) that it is an improvement that will be done soon.
 
   4) **Dashboard** and **Import dataset** :
 
