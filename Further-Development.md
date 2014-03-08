@@ -21,6 +21,12 @@ Therefore, it is not quite convenient to manually add/modify/delete it every tim
 
 ##Graphs and charts
 
+There are many types of graph and chart that can be developed for providing more point of view in data. For example:
+
+* History of positions
+* History of trajectories
+* Heat map of patient's position
+* Activities of daily living of each sensor
 
 ##Web service for import system
 
