@@ -63,5 +63,5 @@ To add new data, you can click on _Import dataset_. There you choose the patient
 Once you have entered your login and password, you should be able to have access to your **dashboard**.
 This page enables you to manage roles and users. You can list them, filter or delete them, or add a new one.
 
-To get information on the sources of the platform, please refer to the [Developer Guide].
+To get information on the sources of the platform, please refer to the [Developer Guide](https://github.com/lvarayut/S5/wiki/Developer-Guide).
 
