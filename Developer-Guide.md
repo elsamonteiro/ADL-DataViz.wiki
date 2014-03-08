@@ -49,10 +49,10 @@ The architecture is composed of four independent layers - **User interface**, **
 <img src="https://googledrive.com/host/0B1dk2UFQSRerVGJIaFdXeTF2Z3c/S5-Architecture.png" alt="S5-Archritecture"/>
 </p>
 
-* **User interface layer** - Contains deferent graphic user interface types (View)
+* **User interface layer** - Contains deferent graphic user interface types. _(View)_
 * **Security layer** - Authenticate and Authorize a user by using [Symfony Security System](http://symfony.com/doc/current/book/security.html)
-* **Content processing layer** - is the glue between **User interface layer** and **Content provider layer**. It is used to generate/filter data for a requested graph. (Controller)
-* **Content provider layer** - Deals with fetching data from the database and also importing new data.  
+* **Content processing layer** - is the glue between **User interface layer** and **Content provider layer**. It is used to generate/filter data for a requested graph. _(Controller)_
+* **Content provider layer** - Deals with fetching data from the database and also importing new data. _(Model)_
 
 You can notice that our architecture follows the concept of **Model-View-Controller**, [MVC](http://en.wikipedia.org/wiki/Model–view–controller) as well.   
 
