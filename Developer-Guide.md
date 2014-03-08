@@ -1,6 +1,6 @@
 ***
 
-This **Developer Guide** gives you precisely all the ideas behind the development scenes. It is composed of [Installation](#installation), [Architecture](#architecture), and [Back-end site](#back-end-site). These will help you understand comprehensively and be able to develop further functions for this project.
+This **Developer Guide** gives you precisely all the ideas behind the development scenes. It is composed of [Installation](#installation), [Architecture](#architecture), and [Back-end site](#back-end-site). These will help you understand comprehensively and be able to develop [further functions](https://github.com/lvarayut/S5/wiki/Further-Development) for this project.
 
 ##Installation
 The installation for this project is incredibly easy. We provide some commands that you can run using your own command line tool. 
