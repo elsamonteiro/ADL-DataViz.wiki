@@ -44,7 +44,7 @@ The database is currently installed. We also provided some default data for the 
 
 That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page! 
 
-**NOTE:** Here is the default administrator account -  Username :admin, Password: admin
+**NOTE:** You can use the default administrator account -  Username :admin, Password: admin
 
 ##Architecture
 
