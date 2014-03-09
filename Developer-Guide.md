@@ -42,7 +42,10 @@ The database is currently installed. We also provided some default data for the 
 
 `php app/console doctrine:fixtures:load`
 
-That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page!
+That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page! 
+
+**NOTE:** Here is the default administrator account -  Username :admin, Password: admin
+
 ##Architecture
 
 The architecture is composed of four independent layers - **User interface**, **Security**, **Content processing**, and **Content provider** layer. We intently designed these independent layers  for the sake of separately developing, testing, and deploying. This means that you can have small teams working on deferent tasks without interruptions from each other. 
