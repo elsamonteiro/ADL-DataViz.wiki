@@ -35,6 +35,7 @@ parameters:
 Now, let's create the database and tables by using the following command: 
 
 `php app/console doctrine:database:create`
+
 `php app/console doctrine:schema:create`
 
 The database is currently installed. We also provided some default data for the good starting point:
