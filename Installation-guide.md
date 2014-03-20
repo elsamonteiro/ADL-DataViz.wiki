@@ -1,28 +1,15 @@
 
-
 This **Installation Guide** guides you through the installation process of the web server for the monitoring of elderly people through home automation data. The process is detailed for Ubuntu users, using an Apache server. 
 
 At first, make sure you have the necessary tools. 
-* Apache 2
+* Apache 2 `sudo apt-get install apache2`
+* PHP5 `sudo apt-get install libapache2-mod-php5`
+* MySQL `sudo apt-get install libapache2-mod-auth-mysql php5-mysql`
+* Some tools for PHP `sudo apt-get install php5-intl php5-curl php5-apc`
 
-`sudo apt-get install apache2`
-* PHP5
+Start the Apache server: `sudo service apache2 restart`
 
-`sudo apt-get install libapache2-mod-php5`
-* MySQL
-
-`sudo apt-get install libapache2-mod-auth-mysql php5-mysql`
-* Some tools for PHP
-
-`sudo apt-get install php5-intl php5-curl php5-apc`
-
-Start the Apache server: 
-
-`sudo service apache2 restart`
-
-Go to the root directory of localhost (`/var/www`), and get the sources:
-
-`git clone https://github.com/juliesoulas/S5.git`
+Go to the root directory of localhost (`/var/www`), and get the sources: `git clone https://github.com/juliesoulas/S5.git`
 
 Get composer and install it: 
 
