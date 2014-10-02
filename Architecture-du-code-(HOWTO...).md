@@ -10,6 +10,6 @@ Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_b
 Utilise des fichiers [YAML](http://www.yaml.org/) pour décrire où se trouvent les fichiers qui concernent une URL donnée. Ça se passe dans `app/config/routing_dev.yml`
 
 ### Pour chaque page finale:
-* un controller: gère le HTTP, avec des objets Request et Response. On crée des classes MyController, qui héritent de Controller, et qui vont gérer, pour une opération souhaitée, la logique correspondante. En particulier, la méthode render(), qui s'occupe de l'évaluation d'un template dans le contexte courant (remplace donc les variables du template par le contenu souhaité).
+* un controller: gère le HTTP, avec des objets Request et Response. On crée des classes MyController, qui héritent de Controller, et qui vont gérer, pour une opération souhaitée, la logique correspondante. En particulier, la méthode render(), qui s'occupe de l'évaluation d'un template dans le contexte courant (remplace donc les variables du template par le contenu souhaité). Le controlleur à utiliser pour chaque page est défini dans le fichier de Routing. Les controlleurs sont normalement dans `src/NomDuProjet/NomDuBundle/Controller`
 * un template ([TWIG](http://twig.sensiolabs.org/doc/templates.html)): gère l'organisation du HTML. Est ensuite compilé pour générer le fichier php classique.
 
