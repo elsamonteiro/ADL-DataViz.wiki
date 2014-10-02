@@ -4,7 +4,7 @@
 
 
 # Symfony
-Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_big_picture.html). L'idée de base: séparer les taches. Les appels aux données, les pages HTML, la logique derrière les appels sont gérés séparément.
+Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_big_picture.html)). Quelques infos extraites du Quicktour sont détaillées ici. L'idée de base: séparer les taches. Les appels aux données, les pages HTML, la logique derrière les appels sont gérés séparément.
 
 ### Routing
 Utilise des fichiers [YAML](http://www.yaml.org/) pour décrire où se trouvent les fichiers qui concernent une URL donnée. Ça se passe dans `app/config/routing_dev.yml`
