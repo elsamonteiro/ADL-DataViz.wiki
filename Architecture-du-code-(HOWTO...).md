@@ -4,10 +4,13 @@
 
 
 # Symfony
-Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_big_picture.html)). Quelques infos extraites du Quicktour sont détaillées ici. L'idée de base: séparer les taches. Les appels aux données, les pages HTML, la logique derrière les appels sont gérés séparément.
+Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_big_picture.html)). Quelques infos extraites du Quicktour sont détaillées ici. L'idée de base: séparer les taches. Les appels aux données, les pages HTML, la logique derrière les appels sont gérés séparément. Petit lexique: [lexique Symfony](http://symfony.com/doc/current/glossary.html)
 
 ### Routing
 Utilise des fichiers [YAML](http://www.yaml.org/) pour décrire où se trouvent les fichiers qui concernent une URL donnée. Ça se passe dans `app/config/routing_dev.yml`
+
+### Bundles
+Groupe organisé de fichiers (HTML, JS, PHP, CSS, ...) qui constituent une tout (site, blog).
 
 ### Template
 [TWIG](http://twig.sensiolabs.org/doc/templates.html): gère l'organisation du HTML. Est ensuite compilé pour générer le fichier php classique. Les templates sont dans `src/NomDuProjet/NomDuBundleBundle/Resources/views/NomDuBundle`, et finissent en `.html.twig`.
