@@ -9,14 +9,20 @@ Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_b
 ### Routing
 Utilise des fichiers [YAML](http://www.yaml.org/) pour décrire où se trouvent les fichiers qui concernent une URL donnée. Ça se passe dans `app/config/routing_dev.yml`
 
-### Pour chaque page finale:
-* un controller: gère le HTTP, avec des objets Request et Response. On crée des classes MyController, qui héritent de Controller, et qui vont gérer, pour une opération souhaitée, la logique correspondante. En particulier, la méthode render(), qui s'occupe de l'évaluation d'un template dans le contexte courant (remplace donc les variables du template par le contenu souhaité). Le controlleur à utiliser pour chaque page est défini dans le fichier de Routing. Les controlleurs sont normalement dans `src/NomDuProjet/NomDuBundleBundle/Controller`. Ils implémentent des méthodes "Action". Il est possible de controller quelle action est déclenchée en fonction de l'URL grace aux annotations, idem pour les templates à utiliser
-Exemple:
+### Template
+[TWIG](http://twig.sensiolabs.org/doc/templates.html): gère l'organisation du HTML. Est ensuite compilé pour générer le fichier php classique. Les templates sont dans `src/NomDuProjet/NomDuBundleBundle/Resources/views/NomDuBundle`, et finissent en `.html.twig`.
+
+### Controllers
+* Controller: gère le HTTP, avec des objets Request et Response. 
+* On crée des classes MyController, qui héritent de Controller, et qui vont gérer, pour une opération souhaitée, la logique correspondante. En particulier, la méthode render(), qui s'occupe de l'évaluation d'un template dans le contexte courant (remplace donc les variables du template par le contenu souhaité). 
+* Le controlleur à utiliser pour chaque page est défini dans le fichier de routing. 
+* Les controlleurs sont normalement dans `src/NomDuProjet/NomDuBundleBundle/Controller`. 
+* Ils implémentent des méthodes "Action". En plus du controle via le fichier de routing, il est possible de controller quelle action est déclenchée en fonction de l'URL grace aux annotations, idem pour les templates à utiliser. Par exemple:
 ```
 /**
  * @Route("/hello/{name}", name="_demo_hello")
  * @Template()
  */
 ```
-* un template ([TWIG](http://twig.sensiolabs.org/doc/templates.html)): gère l'organisation du HTML. Est ensuite compilé pour générer le fichier php classique. Les templates sont dans `src/NomDuProjet/NomDuBundleBundle/Resources/views/NomDuBundle`, et finissent en `.html.twig`.
+* un template 
 
