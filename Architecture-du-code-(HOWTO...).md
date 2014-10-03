@@ -10,7 +10,7 @@ Voir le tour rapide ([Quicktour](http://symfony.com/doc/current/quick_tour/the_b
 Utilise des fichiers [YAML](http://www.yaml.org/) pour décrire où se trouvent les fichiers qui concernent une URL donnée. Ça se passe dans `app/config/routing_dev.yml`
 
 ### Bundles
-Groupe organisé de fichiers (HTML, JS, PHP, CSS, ...) qui constituent une tout (site, blog).
+Groupe organisé de fichiers (HTML, JS, PHP, CSS, ...) qui constituent un tout (site, blog, plugin, Symfony). Ils sont stockés dans `vendor` s'il s'agit de modules tiers, et dans `src` s'ils contiennent le code de l'application courante. Leur nom fini avec le mot clé `Bundle`. Pour chaque Bundle, une classe Les bundles utilisés sont enregistrés dans `app/AppKernel.php`.
 
 ### Template
 [TWIG](http://twig.sensiolabs.org/doc/templates.html): gère l'organisation du HTML. Est ensuite compilé pour générer le fichier php classique. Les templates sont dans `src/NomDuProjet/NomDuBundleBundle/Resources/views/NomDuBundle`, et finissent en `.html.twig`.
