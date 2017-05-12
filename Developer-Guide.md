@@ -7,23 +7,24 @@ The installation for this project is incredibly easy. We provide some commands t
 
 Firstly, you need to pull our codes from Github, make sure that you already installed git on your operation system, then, put them into your [localhost](http://en.wikipedia.org/wiki/Localhost). Open your command line tool and submit the following code:
 
-`git clone https://github.com/lvarayut/S5.git`
+`git clone https://github.com/elsamonteiro/ADL-DataViz.git`
 
 Now, you must install dependencies of our project, it takes for a while to install them:
 
+`php composer.phar self-update` 
 `php composer.phar install`
 
 At this point, you should get the codes ready for developing. However, you could not be able run the site yet because the database is not already installed. So, you must setup the your database username/password. Open the **parameters.yml** file
 
 ```yml
-# /htdocs/S5/app/config
+# app/config/parameters.yml
 parameters:
     database_driver: pdo_mysql
     database_host: 127.0.0.1
     database_port: null
     database_name: visplat
-    database_user: root            #Change it to be your own database username
-    database_password: null        #Change it to be your own database password
+    database_user: root            #Change it to be your own MySQL database username
+    database_password: null        #Change it to be your own MySQL database password
     mailer_transport: smtp
     mailer_host: 127.0.0.1
     mailer_user: null
