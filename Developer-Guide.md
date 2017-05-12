@@ -11,8 +11,10 @@ Firstly, you need to pull our codes from Github, make sure that you already inst
 
 Now, you must install dependencies of our project, it takes for a while to install them:
 
-`php composer.phar self-update` 
-`php composer.phar install`
+```
+php composer.phar self-update 
+php composer.phar install
+```
 
 At this point, you should get the codes ready for developing. However, you could not be able run the site yet because the database is not already installed. So, you must setup the your database username/password. Open the **parameters.yml** file
 
