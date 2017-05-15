@@ -15,6 +15,9 @@ Now, you must install dependencies of our project, it takes for a while to insta
 php composer.phar self-update 
 php composer.phar install
 ```
+Make `app/cache` and `app/logs` writable (`chmod -R 777`).
+
+Make sure Symphony is working: execute `php app/check.php`, and fix the reported errors and warnings.
 
 At this point, you should get the codes ready for developing. However, you could not be able run the site yet because the database is not already installed. So, you must setup the your database username/password. The chosen user **must have database creation privileges**. Open the **parameters.yml** file
 
