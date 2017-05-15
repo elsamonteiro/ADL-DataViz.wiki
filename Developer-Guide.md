@@ -16,7 +16,7 @@ php composer.phar self-update
 php composer.phar install
 ```
 
-At this point, you should get the codes ready for developing. However, you could not be able run the site yet because the database is not already installed. So, you must setup the your database username/password. Open the **parameters.yml** file
+At this point, you should get the codes ready for developing. However, you could not be able run the site yet because the database is not already installed. So, you must setup the your database username/password. The chosen user **must have database creation privileges**. Open the **parameters.yml** file
 
 ```yml
 # app/config/parameters.yml
@@ -45,7 +45,7 @@ The database is currently installed. We also provided some default data for the 
 
 `php app/console doctrine:fixtures:load`
 
-That's it for the procedure of installation. Now, let's open <http://localhost/s5/web/app_dev.php> to see our beautiful web page! 
+That's it for the procedure of installation. Now, let's open <http://localhost/ADL-DataViz/web/app_dev.php> to see our beautiful web page! 
 
 **NOTE:** You can use the default administrator account -  username and password are "admin".
 
